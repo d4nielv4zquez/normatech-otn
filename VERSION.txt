@@ -1,0 +1,3 @@
+NORMATECH v0.2.0
+Fecha de preparación: 2026-12-19
+Esquema IndexedDB: 1 (compatible con la base de datos inicial).
