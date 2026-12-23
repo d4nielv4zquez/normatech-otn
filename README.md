@@ -1,5 +1,4 @@
-# NORMATECH v0.2.0 — OTN Santiago de Cuba - Guantánamo
-
+# NORMATECH v0.2.0
 Aplicación web offline-first, mobile-first y sin dependencias externas.
 
 ## Archivos del sitio
